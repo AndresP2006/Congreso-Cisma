@@ -77,3 +77,5 @@ desktop.ini
 *~
 *.sublime-project
 *.sublime-workspace
+pnpm-lock.yaml
+pnpm-workspace.yaml
